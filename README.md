@@ -5,22 +5,6 @@
 ![Python](https://img.shields.io/badge/Python-3.x-blue) ![pandas](https://img.shields.io/badge/pandas-data%20analysis-150458) ![Jupyter](https://img.shields.io/badge/Jupyter-Notebook-F37626)
 
 ---
-
-## Table of Contents
-
-1. [Executive Summary](#executive-summary)
-2. [Business Problem](#business-problem)
-3. [Dataset](#dataset)
-4. [Methodology](#methodology)
-5. [Findings](#findings)
-6. [Recommendations](#recommendations)
-7. [Limitations](#limitations)
-8. [Skills Demonstrated](#skills-demonstrated)
-9. [Project Structure](#project-structure)
-10. [How to Run](#how-to-run)
-
----
-
 ## Executive Summary
 
 Kakuma Fresh Mart is a retail business with three branches: **Kakuma Town, Lodwar and Kitale**. This project takes three weeks of raw sales records (1 to 21 October 2026), cleans them, and answers four questions about where revenue comes from, what drives it, how customers behave and when sales peak.
